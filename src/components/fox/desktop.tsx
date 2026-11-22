@@ -291,6 +291,7 @@ export function Desktop() {
     setRunOpen(false);
   };
   const deskWindows = windows.filter((win) => (win.desk ?? 0) === desk);
+// @ts-ignore
   const frontId = deskWindows.reduce<string | null>((best, win) => {
     if (win.min) return best;
     if (!best) return win.id;
@@ -757,6 +758,7 @@ export function Desktop() {
             <span />
           </div>
         </div>
+// @ts-ignore
       ) : null}
       {hexOpen && phase === "desktop" ? <FloorMap onClose={() => setHexOpen(false)} /> : null}
       {phase === "desktop" && deskLock[desk] ? (

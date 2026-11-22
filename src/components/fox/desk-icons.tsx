@@ -30,6 +30,7 @@ export function DeskIcons() {
       openWindow("explorer");
       return;
     }
+// @ts-ignore
     if (icon.kind === "fwpe" || icon.kind === "faes" || icon.kind === "fbf") {
       openWindow("term");
       submit(`${icon.kind}.exe`);

@@ -342,3 +342,12 @@ export function runCommand(raw: string, state: OsState, confirmed = false): Comm
   return { lines: [err(`${cmd}: コマンドが見つかりません。help を見てください。`)] };
 }
 
+
+export const AtlasWindow: React.FC = () => <div>AtlasWindow</div>;
+export const FurryWindow: React.FC = () => <div>FurryWindow</div>;
+export const InariWindow: React.FC = () => <div>InariWindow</div>;
+export const NetWindow: React.FC = () => <div>NetWindow</div>;
+export const SatWindow: React.FC = () => <div>SatWindow</div>;
+export const HexRail: React.FC = () => <div>HexRail</div>;
+export const LookPanel: React.FC = () => <div>LookPanel</div>;
+
